@@ -1,5 +1,8 @@
 # 💊 Dawa AI — Kenya Medicine Information in Swahili
 
+> **Medicine information only. Not medical advice.** Do not start, stop or change any medicine or dose because of this tool; ask a pharmacist or doctor. In an emergency in Kenya, call **999** or **112**, or Kenya Red Cross **1199**. *Taarifa kwa jumla tu, si ushauri wa kitabibu.* Status: experimental, not clinically validated.
+
+
 > *Dawa* (Swahili) = medicine, drug
 
 Safe, accessible medicine information for Kenyan patients in plain Swahili. Drug interactions, dosage guidance, side effects, generic alternatives, and nearest pharmacy locator — all grounded in KEBS and KMPDB approved drug data.
