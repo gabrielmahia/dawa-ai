@@ -7,7 +7,7 @@
 
 Safe, accessible medicine information for Kenyan patients in plain Swahili. Drug interactions, dosage guidance, side effects, generic alternatives, and nearest pharmacy locator — all grounded in KEBS and KMPDB approved drug data.
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://dawaai.streamlit.app)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://dawahapa.streamlit.app)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## Why This Matters
